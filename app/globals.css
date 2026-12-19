@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { /* 2017 Light */
+  --page: #e3e3e3; --card: #ffffff; --nav: #0074bd; --side: #ffffff;
+  --ink: #393b3d; --mute: #6d6d6d; --line: #d9d9d9;
+}
+[data-theme='dark'] { /* 2019 Dark */
+  --page: #232527; --card: #393b3d; --nav: #191b1d; --side: #232527;
+  --ink: #ffffff; --mute: #b8b8b8; --line: #4a4c4e;
+}
+body { background: var(--page); color: var(--ink); font-size: 14px; }
+.scroll-x { scrollbar-width: thin; }
+.shadow-card { box-shadow: 0 1px 3px rgba(150,150,150,.4); }
+a { color: inherit; text-decoration: none; }
